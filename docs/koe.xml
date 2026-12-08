@@ -3,14 +3,14 @@
   <id>urn:uuid:68063373-3ad6-50d8-8522-8cab8b779a7e</id>
   <title>双语书架</title>
   <subtitle>future/proof 每周新文 + 精选单本，本地模型逐段中英对照</subtitle>
-  <updated>2026-12-08T00:04:52Z</updated>
+  <updated>2026-12-08T00:12:57Z</updated>
   <author><name>Dan Koe</name></author>
   <link rel="self" href="https://revverwang.github.io/k/koe.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://revverwang.github.io/k/koe.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
     <title>态势感知基金投资者信·第五封（中英对照精选版）</title>
     <id>urn:uuid:5ca17f94-99fc-5efa-8a32-e12f849d322b</id>
-    <updated>2026-12-08T00:04:52Z</updated>
+    <updated>2026-12-08T00:12:57Z</updated>
     <author><name>SALP</name></author>
     <content type="text">EPUB · 2133 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/SALP-Letter5-Bilingual.epub"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>刘润年度演讲2026：进化的力量</title>
     <id>urn:uuid:0cce4cce-1cff-551e-9303-4bf315ed74f7</id>
-    <updated>2026-12-08T00:04:52Z</updated>
+    <updated>2026-12-08T00:12:57Z</updated>
     <author><name>刘润</name></author>
     <content type="text">EPUB · 84 KB · 中文全文</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Liurun-2026-Evolution-Power.epub"/>
@@ -46,6 +46,14 @@
     <author><name>Dan Koe</name></author>
     <content type="text">EPUB · 367 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2026-11-27-Dan-Koe-Weekly.epub"/>
+  </entry>
+  <entry>
+    <title>周恩来的汇报思路和方法——让毛主席从不追问的汇报天花板是什么样的？</title>
+    <id>urn:uuid:ab9cae9d-3531-54fc-b552-0c1f3558d221</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <author><name>知乎职场方法论</name></author>
+    <content type="text">EPUB · 188 KB · 中英对照</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2026-11-23-Zhou-Enlai-Reporting-Method.epub"/>
   </entry>
   <entry>
     <title>Dan Koe·双语专栏 2026-11-21</title>
