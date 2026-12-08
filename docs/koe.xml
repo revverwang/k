@@ -3,14 +3,14 @@
   <id>urn:uuid:68063373-3ad6-50d8-8522-8cab8b779a7e</id>
   <title>双语书架</title>
   <subtitle>future/proof 每周新文 + 精选单本，本地模型逐段中英对照</subtitle>
-  <updated>2026-12-08T00:12:57Z</updated>
+  <updated>2026-12-08T00:26:14Z</updated>
   <author><name>Dan Koe</name></author>
   <link rel="self" href="https://revverwang.github.io/k/koe.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://revverwang.github.io/k/koe.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
     <title>态势感知基金投资者信·第五封（中英对照精选版）</title>
     <id>urn:uuid:5ca17f94-99fc-5efa-8a32-e12f849d322b</id>
-    <updated>2026-12-08T00:12:57Z</updated>
+    <updated>2026-12-08T00:26:14Z</updated>
     <author><name>SALP</name></author>
     <content type="text">EPUB · 2133 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/SALP-Letter5-Bilingual.epub"/>
@@ -18,7 +18,7 @@
   <entry>
     <title>刘润年度演讲2026：进化的力量</title>
     <id>urn:uuid:0cce4cce-1cff-551e-9303-4bf315ed74f7</id>
-    <updated>2026-12-08T00:12:57Z</updated>
+    <updated>2026-12-08T00:26:14Z</updated>
     <author><name>刘润</name></author>
     <content type="text">EPUB · 84 KB · 中文全文</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Liurun-2026-Evolution-Power.epub"/>
@@ -30,6 +30,14 @@
     <author><name>秦林夕</name></author>
     <content type="text">EPUB · 176 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2026-12-08-Cross-Dept-Collaboration.epub"/>
+  </entry>
+  <entry>
+    <title>现在是2026年，谁能全方位来预言一下十年后的中国？（人口与房产篇）</title>
+    <id>urn:uuid:b7a7a272-13a4-5a13-8d8a-199df2bd7e92</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <author><name>知乎答主</name></author>
+    <content type="text">EPUB · 151 KB · 中英对照</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2026-12-08-China-2036-Population-Housing.epub"/>
   </entry>
   <entry>
     <title>SpaceX CFO 深度访谈：星舰二级回收后，为什么说太空算力的运营成本是零？</title>
