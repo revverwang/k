@@ -3,14 +3,22 @@
   <id>urn:uuid:68063373-3ad6-50d8-8522-8cab8b779a7e</id>
   <title>双语书架</title>
   <subtitle>future/proof 每周新文 + 精选单本，本地模型逐段中英对照</subtitle>
-  <updated>2026-12-10T10:40:46Z</updated>
+  <updated>2026-12-10T23:43:15Z</updated>
   <author><name>Dan Koe</name></author>
   <link rel="self" href="https://revverwang.github.io/k/koe.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://revverwang.github.io/k/koe.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
+    <title>有没有什么比较炸裂的历史故事？（知乎全回答）</title>
+    <id>urn:uuid:0b783a04-b387-559d-a995-d77a4671de80</id>
+    <updated>2026-12-10T23:43:15Z</updated>
+    <author><name>知乎答主合集</name></author>
+    <content type="text">EPUB · 536 KB · 中英对照</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Historical-Stories-Q651580200.epub"/>
+  </entry>
+  <entry>
     <title>态势感知基金投资者信·第五封（中英对照精选版）</title>
     <id>urn:uuid:5ca17f94-99fc-5efa-8a32-e12f849d322b</id>
-    <updated>2026-12-10T10:40:46Z</updated>
+    <updated>2026-12-10T23:43:15Z</updated>
     <author><name>SALP</name></author>
     <content type="text">EPUB · 2133 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/SALP-Letter5-Bilingual.epub"/>
@@ -18,7 +26,7 @@
   <entry>
     <title>刘润年度演讲2026：进化的力量</title>
     <id>urn:uuid:0cce4cce-1cff-551e-9303-4bf315ed74f7</id>
-    <updated>2026-12-10T10:40:46Z</updated>
+    <updated>2026-12-10T23:43:15Z</updated>
     <author><name>刘润</name></author>
     <content type="text">EPUB · 84 KB · 中文全文</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Liurun-2026-Evolution-Power.epub"/>
@@ -26,7 +34,7 @@
   <entry>
     <title>抗美援朝（老旦聊历史系列全录）</title>
     <id>urn:uuid:eabebc1f-000e-5259-8b86-a729220332b7</id>
-    <updated>2026-12-10T10:40:46Z</updated>
+    <updated>2026-12-10T23:43:15Z</updated>
     <author><name>老旦聊历史</name></author>
     <content type="text">EPUB · 795 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/LaoDan-Korean-War-Series-Complete.epub"/>
