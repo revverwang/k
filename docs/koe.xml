@@ -3,22 +3,30 @@
   <id>urn:uuid:68063373-3ad6-50d8-8522-8cab8b779a7e</id>
   <title>双语书架</title>
   <subtitle>future/proof 每周新文 + 精选单本，本地模型逐段中英对照</subtitle>
-  <updated>2026-12-22T02:16:55Z</updated>
+  <updated>2026-12-22T02:20:47Z</updated>
   <author><name>Dan Koe</name></author>
   <link rel="self" href="https://revverwang.github.io/k/koe.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://revverwang.github.io/k/koe.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
     <title>历史上有哪些无比悲壮的战争场面？（知乎全回答）</title>
     <id>urn:uuid:da4ec8d1-61df-5979-9924-f3d35df5ae21</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 575 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Tragic-War-Scenes-Q427460993.epub"/>
   </entry>
   <entry>
+    <title>天空的访客：人类有史记载以来的不明飞行物目击全记录（上篇：远古至1900年）</title>
+    <id>urn:uuid:557f24c7-0294-53a7-9fae-d7f022fa74a5</id>
+    <updated>2026-12-22T02:20:47Z</updated>
+    <author><name>星云流动</name></author>
+    <content type="text">EPUB · 15080 KB · 中英对照</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Sky-Visitors-UFO-2026.epub"/>
+  </entry>
+  <entry>
     <title>历史上有没有政治家相互试探的高明对话？（知乎全回答）</title>
     <id>urn:uuid:42db1b86-5667-59b8-8102-5cbc182b9534</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 140 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Political-Dialogue-Q663491800.epub"/>
@@ -26,7 +34,7 @@
   <entry>
     <title>你有什么比较准确的识人技巧？（知乎全回答）</title>
     <id>urn:uuid:2afac3ed-2cef-5400-b7c3-03e20fb4bf72</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 1036 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-People-Reading-Q369993895.epub"/>
@@ -34,7 +42,7 @@
   <entry>
     <title>什么是管理者最关键的能力？（知乎全回答）</title>
     <id>urn:uuid:498cc4f0-20f3-5925-ac00-752282c8b862</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 184 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Management-Key-Skill-Q2003785545638245689.epub"/>
@@ -42,7 +50,7 @@
   <entry>
     <title>从厉害的领导身上，我们可以学到什么？（知乎全回答）</title>
     <id>urn:uuid:d3f485ef-88ab-51d9-a02a-61e560f06b5d</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 1249 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Learn-From-Great-Leaders-Q14471919865.epub"/>
@@ -50,7 +58,7 @@
   <entry>
     <title>什么叫作会玩政治?（知乎全回答）</title>
     <id>urn:uuid:b163d0ba-bdcb-5c23-848b-852105111258</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 468 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-How-to-Play-Politics-Q25873832.epub"/>
@@ -58,7 +66,7 @@
   <entry>
     <title>有没有什么比较炸裂的历史故事？（知乎全回答）</title>
     <id>urn:uuid:0b783a04-b387-559d-a995-d77a4671de80</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 536 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Historical-Stories-Q651580200.epub"/>
@@ -66,7 +74,7 @@
   <entry>
     <title>你心中的伟人是谁，他有哪些缺点和优点？（知乎全回答）</title>
     <id>urn:uuid:c2f3621f-fee3-52e5-b70d-31d7a1f7f8de</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 181 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Great-Person-Q1931119626839897171.epub"/>
@@ -74,7 +82,7 @@
   <entry>
     <title>特优秀的人身上有哪些特质？（知乎全回答）</title>
     <id>urn:uuid:05e8a779-cc1c-5b2d-b5ba-361697a63a95</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 121 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Excellent-Traits-Q12275600154.epub"/>
@@ -82,7 +90,7 @@
   <entry>
     <title>最令你醍醐灌顶的一句话是什么？（知乎全回答）</title>
     <id>urn:uuid:62c0101b-135b-5567-8729-6ca880293564</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 7006 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Epiphany-Quotes-Q566420596.epub"/>
@@ -90,7 +98,7 @@
   <entry>
     <title>最好的学习方法是什么？（知乎全回答）</title>
     <id>urn:uuid:736d4e7d-54a6-564c-8cf8-f28f79d05500</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>知乎答主合集</name></author>
     <content type="text">EPUB · 668 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Best-Learning-Method.epub"/>
@@ -98,7 +106,7 @@
   <entry>
     <title>态势感知基金投资者信·第五封（中英对照精选版）</title>
     <id>urn:uuid:5ca17f94-99fc-5efa-8a32-e12f849d322b</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>SALP</name></author>
     <content type="text">EPUB · 2133 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/SALP-Letter5-Bilingual.epub"/>
@@ -106,7 +114,7 @@
   <entry>
     <title>刘润年度演讲2026：进化的力量</title>
     <id>urn:uuid:0cce4cce-1cff-551e-9303-4bf315ed74f7</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>刘润</name></author>
     <content type="text">EPUB · 84 KB · 中文全文</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Liurun-2026-Evolution-Power.epub"/>
@@ -114,7 +122,7 @@
   <entry>
     <title>抗美援朝（老旦聊历史系列全录）</title>
     <id>urn:uuid:eabebc1f-000e-5259-8b86-a729220332b7</id>
-    <updated>2026-12-22T02:16:55Z</updated>
+    <updated>2026-12-22T02:20:47Z</updated>
     <author><name>老旦聊历史</name></author>
     <content type="text">EPUB · 795 KB · 中英对照</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/LaoDan-Korean-War-Series-Complete.epub"/>
